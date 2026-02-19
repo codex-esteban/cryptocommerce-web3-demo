@@ -1,0 +1,13 @@
+node_modules/
+.env
+.env.local
+.DS_Store
+build/
+dist/
+sn-api/src/utils/*.json
+sn-api/.env.example
+sn-api/.env
+*.json
+.env
+node_modules/
+sn-api/.env.example

@@ -1,0 +1,166 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=DM+Sans:wght@400;500;600;700&display=swap');
+
+.ws-section { padding: 32px 40px; background: #f8f9fb; border-top: 3px solid #0a0a0a; }
+
+.ws-banner { display:flex; align-items:center; justify-content:space-between; background:#0a0a0a; border-radius:16px; padding:24px 32px; margin-bottom:28px; flex-wrap:wrap; gap:20px; }
+.ws-banner-left { display:flex; align-items:center; gap:16px; }
+.ws-banner-hex { font-size:40px; color:#00f5d4; line-height:1; }
+.ws-banner-title { font-family:'Space Mono',monospace; font-size:20px; font-weight:700; color:#fff; letter-spacing:1px; }
+.ws-banner-sub { font-family:'DM Sans',sans-serif; font-size:13px; color:#8b949e; margin-top:3px; }
+.ws-banner-right { display:flex; align-items:center; }
+.ws-banner-stats { display:flex; gap:20px; }
+.ws-banner-stat { display:flex; flex-direction:column; align-items:center; background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.1); border-radius:10px; padding:12px 20px; }
+.ws-banner-stat.accent { border-color:rgba(0,245,212,0.3); }
+.ws-stat-val { font-family:'Space Mono',monospace; font-size:22px; font-weight:700; color:#00f5d4; }
+.ws-stat-label { font-size:11px; color:#8b949e; margin-top:3px; text-transform:uppercase; letter-spacing:0.5px; }
+.ws-banner-cta { font-family:'DM Sans',sans-serif; font-size:14px; color:#8b949e; max-width:280px; text-align:right; line-height:1.6; }
+
+.ws-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+@media(max-width:900px){.ws-grid{grid-template-columns:repeat(2,1fr);}}
+@media(max-width:600px){.ws-grid{grid-template-columns:1fr;}.ws-section{padding:20px 16px;}.ws-banner{flex-direction:column;}.ws-banner-cta{text-align:left;}}
+
+.ws-card { background:#fff; border:1.5px solid #e5e7eb; border-radius:16px; padding:24px; display:flex; flex-direction:column; gap:10px; position:relative; transition:border-color 0.2s,box-shadow 0.2s,transform 0.2s; font-family:'DM Sans',sans-serif; }
+.ws-card:hover { border-color:#0a0a0a; box-shadow:4px 4px 0 #0a0a0a; transform:translate(-2px,-2px); }
+.ws-card-badge { position:absolute; top:16px; right:16px; background:#0a0a0a; color:#00f5d4; font-size:11px; font-weight:700; font-family:'Space Mono',monospace; padding:3px 10px; border-radius:20px; letter-spacing:0.5px; }
+.ws-card-emoji-wrap { width:56px; height:56px; background:#f3f4f6; border-radius:14px; display:flex; align-items:center; justify-content:center; }
+.ws-card-emoji { font-size:30px; }
+.ws-card-cat { font-size:11px; font-weight:700; color:#6b7280; text-transform:uppercase; letter-spacing:1px; }
+.ws-card-title { margin:0; font-size:16px; font-weight:700; color:#0a0a0a; line-height:1.3; }
+.ws-card-desc { margin:0; font-size:13px; color:#6b7280; line-height:1.5; flex:1; }
+.ws-card-footer { display:flex; flex-direction:column; gap:10px; margin-top:4px; }
+.ws-card-pricing { display:flex; align-items:baseline; gap:8px; }
+.ws-card-cc { font-family:'Space Mono',monospace; font-size:22px; font-weight:700; color:#0a0a0a; }
+.ws-card-usd { font-size:13px; color:#9ca3af; }
+.ws-card-meta { display:flex; justify-content:space-between; font-size:12px; }
+.ws-card-seller { font-family:'Space Mono',monospace; color:#9ca3af; font-size:11px; }
+.ws-card-stock { color:#16a34a; font-weight:600; }
+.ws-card-stock.low { color:#ea580c; }
+.ws-buy-btn { background:#0a0a0a; color:#fff; border:2px solid #0a0a0a; border-radius:10px; padding:12px; font-family:'DM Sans',sans-serif; font-weight:700; font-size:14px; cursor:pointer; transition:background 0.15s,color 0.15s; width:100%; }
+.ws-buy-btn:hover:not(:disabled) { background:#fff; color:#0a0a0a; }
+.ws-buy-btn:disabled { background:#e5e7eb; border-color:#e5e7eb; color:#9ca3af; cursor:not-allowed; }
+.ws-card-reward-note { font-size:12px; color:#6b7280; text-align:center; }
+
+.ws-nav-connect-btn { background:#0a0a0a; color:#fff; border:2px solid #0a0a0a; border-radius:8px; padding:7px 16px; font-family:'DM Sans',sans-serif; font-size:13px; font-weight:700; cursor:pointer; transition:background 0.15s,color 0.15s; white-space:nowrap; }
+.ws-nav-connect-btn:hover { background:#fff; color:#0a0a0a; }
+.ws-nav-badge { display:flex; align-items:center; gap:7px; background:#0a0a0a; border-radius:8px; padding:6px 12px; font-family:'Space Mono',monospace; font-size:12px; color:#fff; }
+.ws-nav-addr { color:#9ca3af; }
+.ws-nav-bal { color:#00f5d4; font-weight:700; }
+.ws-nav-disconnect { background:none; border:none; color:#6b7280; cursor:pointer; font-size:14px; padding:0 2px; line-height:1; }
+.ws-nav-disconnect:hover { color:#ef4444; }
+
+.ws-overlay { position:fixed; inset:0; background:rgba(0,0,0,0.6); display:flex; align-items:center; justify-content:center; z-index:9999; padding:16px; backdrop-filter:blur(4px); }
+.ws-modal { background:#fff; border:2px solid #0a0a0a; border-radius:20px; width:100%; max-width:480px; font-family:'DM Sans',sans-serif; box-shadow:6px 6px 0 #0a0a0a; animation:ws-pop 0.2s ease; }
+.ws-wallet-modal { background:#fff; border:2px solid #0a0a0a; border-radius:20px; width:100%; max-width:400px; font-family:'DM Sans',sans-serif; box-shadow:6px 6px 0 #0a0a0a; animation:ws-pop 0.2s ease; }
+.ws-modal-head { display:flex; align-items:center; justify-content:space-between; padding:20px 24px; border-bottom:1.5px solid #e5e7eb; }
+.ws-modal-title { font-size:16px; font-weight:700; color:#0a0a0a; }
+.ws-modal-close { background:none; border:none; font-size:18px; color:#9ca3af; cursor:pointer; }
+.ws-modal-close:hover { color:#0a0a0a; }
+.ws-modal-product { display:flex; align-items:center; gap:16px; padding:16px 24px; background:#f8f9fb; border-bottom:1.5px solid #e5e7eb; }
+.ws-modal-emoji { font-size:36px; }
+.ws-modal-pname { font-size:15px; font-weight:700; color:#0a0a0a; }
+.ws-modal-pprice { font-family:'Space Mono',monospace; font-size:13px; color:#6b7280; margin-top:3px; }
+
+.ws-steps { padding:20px 24px; display:flex; flex-direction:column; gap:12px; }
+.ws-step { display:flex; align-items:center; gap:12px; font-size:14px; color:#9ca3af; transition:color 0.2s; }
+.ws-step-done { color:#16a34a; }
+.ws-step-active { color:#0a0a0a; font-weight:600; }
+.ws-step-icon { width:22px; display:flex; align-items:center; justify-content:center; font-size:14px; }
+.ws-step-icon-label { font-size:16px; }
+.ws-step-label { flex:1; }
+.ws-dot-icon { width:10px; height:10px; border-radius:50%; background:#d1d5db; display:inline-block; }
+
+.ws-txhash { margin:0 24px 16px; background:#f8f9fb; border:1px solid #e5e7eb; border-radius:10px; padding:10px 14px; display:flex; align-items:center; gap:10px; flex-wrap:wrap; font-family:'Space Mono',monospace; font-size:12px; }
+.ws-txhash-label { color:#9ca3af; font-weight:700; text-transform:uppercase; font-size:10px; }
+.ws-txhash-val { color:#0a0a0a; word-break:break-all; }
+.ws-txhash-block { color:#9ca3af; margin-left:auto; white-space:nowrap; }
+
+.ws-success-box { margin:0 24px 24px; background:#f0fdf4; border:1.5px solid #16a34a; border-radius:12px; padding:16px; display:flex; flex-direction:column; gap:8px; }
+.ws-success-row { display:flex; align-items:center; justify-content:space-between; font-weight:700; font-size:15px; color:#0a0a0a; }
+.ws-reward-chip { background:#0a0a0a; color:#00f5d4; font-family:'Space Mono',monospace; font-size:12px; padding:4px 10px; border-radius:20px; }
+.ws-success-sub { font-size:12px; color:#16a34a; }
+.ws-done-btn { background:#0a0a0a; color:#fff; border:none; border-radius:10px; padding:10px; font-family:'DM Sans',sans-serif; font-weight:700; font-size:14px; cursor:pointer; margin-top:4px; }
+.ws-done-btn:hover { background:#1a1a1a; }
+
+.ws-wallet-body { padding:24px; display:flex; flex-direction:column; gap:12px; }
+.ws-wallet-sub { margin:0; font-size:14px; color:#6b7280; }
+.ws-provider-btn { display:flex; align-items:center; gap:14px; background:#f8f9fb; border:1.5px solid #e5e7eb; border-radius:12px; padding:14px 18px; font-family:'DM Sans',sans-serif; font-size:15px; font-weight:600; color:#0a0a0a; cursor:pointer; transition:border-color 0.15s,box-shadow 0.15s; width:100%; }
+.ws-provider-btn:hover { border-color:#0a0a0a; box-shadow:3px 3px 0 #0a0a0a; }
+.ws-provider-btn:disabled { opacity:0.5; cursor:not-allowed; }
+.ws-provider-icon { font-size:28px; }
+.ws-provider-name { flex:1; text-align:left; }
+.ws-wallet-note { margin:0; font-size:12px; color:#9ca3af; text-align:center; line-height:1.5; }
+
+.ws-spin { width:16px; height:16px; border:2px solid #e5e7eb; border-top-color:#0a0a0a; border-radius:50%; display:inline-block; animation:ws-spin-anim 0.7s linear infinite; }
+@keyframes ws-spin-anim { to { transform:rotate(360deg); } }
+@keyframes ws-pop { from{opacity:0;transform:scale(0.95) translateY(8px);}to{opacity:1;transform:scale(1) translateY(0);} }
+
+/* ── Wallet Dropdown ── */
+.ws-wallet-dropdown {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  background: #fff;
+  border: 2px solid #0a0a0a;
+  border-radius: 16px;
+  padding: 20px;
+  width: 320px;
+  box-shadow: 6px 6px 0 #0a0a0a;
+  z-index: 10000;
+  font-family: 'DM Sans', sans-serif;
+  animation: ws-pop 0.15s ease;
+}
+.ws-wd-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+  padding-bottom: 16px;
+  border-bottom: 1.5px solid #f3f4f6;
+}
+.ws-wd-avatar { font-size: 36px; }
+.ws-wd-provider { font-weight: 700; font-size: 15px; color: #0a0a0a; }
+.ws-wd-status { font-size: 12px; color: #16a34a; margin-top: 2px; }
+.ws-wd-address-label {
+  font-size: 11px;
+  font-weight: 700;
+  color: #9ca3af;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 6px;
+}
+.ws-wd-address {
+  font-family: 'Space Mono', monospace;
+  font-size: 11px;
+  color: #0a0a0a;
+  background: #f8f9fb;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 10px 12px;
+  word-break: break-all;
+  margin-bottom: 12px;
+  line-height: 1.6;
+}
+.ws-wd-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 1px solid #f3f4f6;
+  margin-bottom: 12px;
+}
+.ws-wd-label { font-size: 13px; color: #6b7280; }
+.ws-wd-val { font-family: 'Space Mono', monospace; font-size: 14px; font-weight: 700; color: #00a878; }
+.ws-wd-disconnect {
+  width: 100%;
+  padding: 10px;
+  background: #fff;
+  border: 1.5px solid #ef4444;
+  border-radius: 10px;
+  color: #ef4444;
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 700;
+  font-size: 13px;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+}
+.ws-wd-disconnect:hover { background: #ef4444; color: #fff; }
